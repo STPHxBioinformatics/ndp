@@ -60,16 +60,22 @@ ndp/                            # This is your working directory (WD)
 ## <a name="setup"></a>Setup
 We tested our pipeline on CentOS (7.9) and Ubuntu (22.04).
 
-1) Install [nextflow(~=23.04)](https://github.com/nextflow-io/nextflow) and [singularity(~=3.8)](https://docs.sylabs.io/guides/3.8/admin-guide/installation.html#before-you-begin).
-2) Pull the repository as such:
+1) Pull the repository:
 
 ```
 git clone https://github.com/STPHxBioinformatics/ndp.git
+cd PATH/TO/ndp
 ```
+
+2) Install [nextflow(~=24.04)](https://github.com/nextflow-io/nextflow) and [singularity(~=3.8)](https://docs.sylabs.io/guides/3.8/admin-guide/installation.html#before-you-begin). Use the provided YAML file to create a conda environment for ndp:
+```
+conda env create -f ndp.yml
+conda activate ndp
+```
+
 3) Install the necessary singularity containers in a new directory PATH/TO/ndp/0_singularity_containers/ as such:
 
 ```
-cd PATH/TO/ndp
 mkdir 0_singularity_containers
 cd  0_singularity_containers
 singularity pull --name nanofilt2.8.0.sif https://depot.galaxyproject.org/singularity/nanofilt:2.8.0--py_0
