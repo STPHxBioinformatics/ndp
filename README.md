@@ -1,6 +1,5 @@
 <p align="center">
-  <img src="assets/ndp_logo.png" width="500" alt="NDP">
-  Nanopore-based demultiplexing and taxonomic profiling
+  <img src="assets/ndp_logo.png" width="800" alt="NDP">
 </p>
 
 ![Release](https://img.shields.io/github/v/release/STPHxBioinformatics/ndp)
