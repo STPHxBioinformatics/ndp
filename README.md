@@ -1,10 +1,11 @@
+[![Release](https://img.shields.io/github/v/release/STPHxBioinformatics/ndp)](https://github.com/STPHxBioinformatics/ndp/releases)
+[![Conda](https://img.shields.io/badge/install_with-conda-4c9e85)](https://docs.conda.io/)
+[![Published in mSystems](https://img.shields.io/badge/Published_in-mSystems-4c9e85)](https://doi.org/10.1128/msystems.00859-24)
+[![License](https://img.shields.io/github/license/STPHxBioinformatics/ndp)](https://github.com/STPHxBioinformatics/ndp/blob/main/LICENSE)
+
 <p align="center">
   <img src="assets/ndp_logo.png" width="800" alt="NDP">
 </p>
-
-![Release](https://img.shields.io/github/v/release/STPHxBioinformatics/ndp)
-![Conda](https://img.shields.io/badge/install_with-conda-4c9e85)
-![License](https://img.shields.io/github/license/STPHxBioinformatics/ndp)
 
 # NDP – Nanopore Demultiplexing Pipeline
 
