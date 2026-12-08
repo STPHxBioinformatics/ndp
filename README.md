@@ -1,3 +1,4 @@
+[![NDP CI](https://github.com/STPHxBioinformatics/ndp/actions/workflows/tests.yml/badge.svg)](https://github.com/STPHxBioinformatics/ndp/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/STPHxBioinformatics/ndp)](https://github.com/STPHxBioinformatics/ndp/releases)
 [![Conda](https://img.shields.io/badge/install_with-conda-4c9e85)](https://docs.conda.io/)
 [![Published in mSystems](https://img.shields.io/badge/Published_in-mSystems-4c9e85)](https://doi.org/10.1128/msystems.00859-24)

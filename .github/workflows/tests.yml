@@ -1,0 +1,29 @@
+name: NDP CI
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  regression-tests:
+    runs-on: ubuntu-latest
+
+    defaults:
+      run:
+        shell: bash -el {0}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Set up Conda environment
+        uses: conda-incubator/setup-miniconda@v4
+        with:
+          miniforge-version: latest
+          activate-environment: ndp
+          environment-file: ndp.yml
+          auto-activate: false
+
+      - name: Run regression tests
+        run: bash tests/run_tests.sh
