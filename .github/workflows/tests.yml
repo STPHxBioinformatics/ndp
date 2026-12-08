@@ -1,3 +1,4 @@
+# Enable CI testing
 name: NDP CI
 
 on:
@@ -40,4 +41,4 @@ jobs:
           auto-activate: false
 
       - name: Run regression tests
-        run: bash tests/run_tests.sh# Enable CI testing
+        run: bash tests/run_tests.sh

@@ -22,4 +22,4 @@ dependencies:
   - emu=3.4.5
 
 variables:
-NXF_DISABLE_CHECK_LATEST: "true"
+  NXF_DISABLE_CHECK_LATEST: "true"
