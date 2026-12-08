@@ -2,7 +2,21 @@ name: NDP CI
 
 on:
   push:
+    paths-ignore:
+      - '**.md'
+      - 'assets/**'
+      - 'docs/**'
+      - '.gitignore'
+      - 'LICENSE'
+
   pull_request:
+    paths-ignore:
+      - '**.md'
+      - 'assets/**'
+      - 'docs/**'
+      - '.gitignore'
+      - 'LICENSE'
+
   workflow_dispatch:
 
 jobs:
