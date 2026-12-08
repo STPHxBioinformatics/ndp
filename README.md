@@ -1,8 +1,10 @@
+<p align="center">
+  <img src="assets/ndp_logo.png" width="500" alt="NDP">
+  Nanopore-based demultiplexing and taxonomic profiling
+</p>
+
 ![Release](https://img.shields.io/github/v/release/STPHxBioinformatics/ndp)
-![Nextflow](https://img.shields.io/badge/Nextflow-24.04.4-4c9e85)
 ![Conda](https://img.shields.io/badge/install_with-conda-4c9e85)
-![Emu](https://img.shields.io/badge/Emu-3.4.5-4c9e85)
-![Platform](https://img.shields.io/badge/platform-Linux-4c9e85)
 ![License](https://img.shields.io/github/license/STPHxBioinformatics/ndp)
 
 # NDP – Nanopore Demultiplexing Pipeline
