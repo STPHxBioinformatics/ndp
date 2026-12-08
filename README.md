@@ -93,6 +93,7 @@ nextflow run main.nf \
 ```
 
 `--reads` accepts a single FASTQ file or a glob matching multiple FASTQ files ("*.fastq").
+
 `--outdir` is automatically created.
 
 ### Pipeline overview
