@@ -1,0 +1,48 @@
+{
+  "inputs": {
+    "2BC.fastq": "3e4bc33940a2311086e7dfacf5fe2daad17884f98cfb8b58df2936bd5d197bfe"
+  },
+  "sequence_outputs": {
+    "01_filtered_reads/f_2BC.fastq": {
+      "reads": 23028,
+      "sha256": "e666cde0f058871a0c3abf60aa8ab6beab94b5f7d338111ceb6d64fc4bc371c6"
+    },
+    "02_bed_files/f_2BC.bed2bc": {
+      "rows": 510,
+      "sha256": "5baa40ac9a223ffb046a835773393cdf28f85c4403972dba7676f84630236474"
+    },
+    "03_split_bed_files/f_2BC_bar_F01_R01.bed": {
+      "rows": 28,
+      "sha256": "32dbb83870b5126ba7c92318003e9d37d769d81b6386f82636d4e94c813ebab9"
+    },
+    "03_split_bed_files/f_2BC_bar_F02_R02.bed": {
+      "rows": 112,
+      "sha256": "f28c5926a236d8cfbd2c3043b16189c69a2875d9f056775bc24e20dc9d8bc58f"
+    },
+    "03_split_bed_files/f_2BC_bar_F07_R07.bed": {
+      "rows": 298,
+      "sha256": "3e0efe4dcbca5da39560e65bc609f668939ce583d379cc808eb119340233f8d4"
+    },
+    "03_split_bed_files/f_2BC_bar_F08_R08.bed": {
+      "rows": 72,
+      "sha256": "81227c1d31d8e3af7a95715e23edd27327ed37e6283a7a9a4f8ec4ae9f8e0152"
+    },
+    "04_final_fastqs/f_2BC_bar_F01_R01_extracted.fastq": {
+      "reads": 28,
+      "sha256": "8a935158f6ab7aa56c0958bc5938eb1259ef0363fe9bbb18f3de55cca2c63133"
+    },
+    "04_final_fastqs/f_2BC_bar_F02_R02_extracted.fastq": {
+      "reads": 112,
+      "sha256": "fb21c340504b3e2198879ce2c81144c2c30bc783579ad2dd1775c06e423fcb1c"
+    },
+    "04_final_fastqs/f_2BC_bar_F07_R07_extracted.fastq": {
+      "reads": 298,
+      "sha256": "c31c93635316b2abfc6d6797575189aaf2b6ac9967c55cea4a2794576c207d6f"
+    },
+    "04_final_fastqs/f_2BC_bar_F08_R08_extracted.fastq": {
+      "reads": 72,
+      "sha256": "d6b3f3286a5192747a8a031db5f937d7a4be2acba6557ab34e4c3f8ede4ba71f"
+    }
+  },
+  "tables": {}
+}

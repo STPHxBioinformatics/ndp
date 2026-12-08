@@ -34,4 +34,4 @@ conda activate PATH/TO/miniconda3/envs/ndp
 
 #add your command lines below
 #############################
-nextflow run ndp2bc_degenerate.nf
+nextflow run main.nf --help
